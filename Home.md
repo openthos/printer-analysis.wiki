@@ -1,5 +1,3 @@
-# doc
-
 Please read OVREVIEW.md.
 
 English version:
